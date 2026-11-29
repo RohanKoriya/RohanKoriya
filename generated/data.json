@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T11:50:20+00:00",
+ "fetched_at": "2026-11-29T11:59:00+00:00",
  "demo": false,
  "username": "RohanKoriya",
  "profile": {
@@ -11,12 +11,24 @@
  },
  "repos": [
   {
+   "name": "Rohan-Portfolio",
+   "description": "",
+   "language": "JavaScript",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-11-29T07:55:50Z",
+   "url": "https://github.com/RohanKoriya/Rohan-Portfolio",
+   "fork": false,
+   "archived": false,
+   "homepage": "https://rohan-portfolio-rust.vercel.app"
+  },
+  {
    "name": "RohanKoriya",
    "description": "",
    "language": "Python",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-27T12:26:15Z",
+   "pushed_at": "2026-11-28T11:50:21Z",
    "url": "https://github.com/RohanKoriya/RohanKoriya",
    "fork": false,
    "archived": false,
@@ -33,18 +45,6 @@
    "fork": false,
    "archived": false,
    "homepage": "https://seo-rank-tracker-swart.vercel.app"
-  },
-  {
-   "name": "Rohan-Portfolio",
-   "description": "",
-   "language": "JavaScript",
-   "stars": 1,
-   "forks": 0,
-   "pushed_at": "2026-11-26T12:25:28Z",
-   "url": "https://github.com/RohanKoriya/Rohan-Portfolio",
-   "fork": false,
-   "archived": false,
-   "homepage": "https://rohan-portfolio-rust.vercel.app"
   },
   {
    "name": "LeadFlow-CRM-Platform",
@@ -182,7 +182,7 @@
  "languages": [
   [
    "JavaScript",
-   1374031
+   1374006
   ],
   [
    "TypeScript",
@@ -210,47 +210,8 @@
   ]
  ],
  "calendar": {
-  "totalContributions": 317,
+  "totalContributions": 318,
   "weeks": [
-   {
-    "contributionDays": [
-     {
-      "contributionCount": 0,
-      "date": "2025-11-23",
-      "weekday": 0
-     },
-     {
-      "contributionCount": 0,
-      "date": "2025-11-24",
-      "weekday": 1
-     },
-     {
-      "contributionCount": 0,
-      "date": "2025-11-25",
-      "weekday": 2
-     },
-     {
-      "contributionCount": 0,
-      "date": "2025-11-26",
-      "weekday": 3
-     },
-     {
-      "contributionCount": 0,
-      "date": "2025-11-27",
-      "weekday": 4
-     },
-     {
-      "contributionCount": 0,
-      "date": "2025-11-28",
-      "weekday": 5
-     },
-     {
-      "contributionCount": 0,
-      "date": "2025-11-29",
-      "weekday": 6
-     }
-    ]
-   },
    {
     "contributionDays": [
      {
@@ -2278,18 +2239,27 @@
       "weekday": 6
      }
     ]
+   },
+   {
+    "contributionDays": [
+     {
+      "contributionCount": 1,
+      "date": "2026-11-29",
+      "weekday": 0
+     }
+    ]
    }
   ]
  },
  "totals": {
-  "commits": 276,
+  "commits": 277,
   "pull_requests": 14,
   "issues": 0,
   "reviews": 0
  },
  "streaks": {
-  "current": 0,
+  "current": 1,
   "longest": 12,
-  "active_days": 79
+  "active_days": 80
  }
 }
