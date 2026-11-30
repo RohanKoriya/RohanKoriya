@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T11:59:00+00:00",
+ "fetched_at": "2026-11-30T13:45:12+00:00",
  "demo": false,
  "username": "RohanKoriya",
  "profile": {
@@ -16,7 +16,7 @@
    "language": "JavaScript",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-29T07:55:50Z",
+   "pushed_at": "2026-11-30T10:14:22Z",
    "url": "https://github.com/RohanKoriya/Rohan-Portfolio",
    "fork": false,
    "archived": false,
@@ -28,7 +28,7 @@
    "language": "Python",
    "stars": 1,
    "forks": 0,
-   "pushed_at": "2026-11-28T11:50:21Z",
+   "pushed_at": "2026-11-29T11:59:01Z",
    "url": "https://github.com/RohanKoriya/RohanKoriya",
    "fork": false,
    "archived": false,
@@ -182,7 +182,7 @@
  "languages": [
   [
    "JavaScript",
-   1374006
+   1376535
   ],
   [
    "TypeScript",
@@ -210,7 +210,7 @@
   ]
  ],
  "calendar": {
-  "totalContributions": 318,
+  "totalContributions": 323,
   "weeks": [
    {
     "contributionDays": [
@@ -2246,20 +2246,25 @@
       "contributionCount": 1,
       "date": "2026-11-29",
       "weekday": 0
+     },
+     {
+      "contributionCount": 5,
+      "date": "2026-11-30",
+      "weekday": 1
      }
     ]
    }
   ]
  },
  "totals": {
-  "commits": 277,
+  "commits": 282,
   "pull_requests": 14,
   "issues": 0,
   "reviews": 0
  },
  "streaks": {
-  "current": 1,
+  "current": 2,
   "longest": 12,
-  "active_days": 80
+  "active_days": 81
  }
 }
